@@ -17,3 +17,4 @@ annotation_task = {
         'base_image_directory': 'sample_data' # path
     }
 }
+```
