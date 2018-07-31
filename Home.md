@@ -18,3 +18,12 @@ annotation_task = {
     }
 }
 ```
+
+## PyMongo Setup
+```
+client = MongoClient(annotation_task['auth']['dburl'], 
+                     annotation_task['auth']['dbport'])
+db = client[annotation_task['auth']['dbname']]
+collection = db['annotations']
+collection.insert_one({'junk': 123})
+```
