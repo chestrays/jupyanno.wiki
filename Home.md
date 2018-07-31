@@ -17,6 +17,9 @@ annotation_task = {
         'base_image_directory': 'sample_data' # path
     }
 }
+
+with open('task.json', 'w') as f:
+    json.dump(annotation_task, f)
 ```
 
 ## PyMongo Setup
