@@ -23,10 +23,19 @@ with open('task.json', 'w') as f:
 ```
 
 ## PyMongo Setup
+
 ```
-client = MongoClient(annotation_task['auth']['dburl'], 
-                     annotation_task['auth']['dbport'])
-db = client[annotation_task['auth']['dbname']]
+US_AUTH = {"dbuser": "web_demo", "dbpassword": "webdemo1", "full_mongo_uri": "mongodb://{dbuser}:{dbpassword}@mongodb://<dbuser>:<dbpassword>@ds263791.mlab.com:63791/jupyanno_us_demo", "dburl": "ds263791.mlab.com", "dbport": 63791, "dbname": "jupyanno_us_demo"}
+```
+
+```
+from pymongo import MongoClient
+cxn = MongoClient(annotation_task['auth']['dburl'], annotation_task['auth']['dbport'])
+db = cxn[annotation_task['auth']['dbname']]
+db.authenticate(annotation_task['auth']['dbuser'], annotation_task['auth']['dbpassword'])
+```
+
+```
 collection = db['annotations']
 collection.insert_one({'junk': 123})
 ```
