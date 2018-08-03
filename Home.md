@@ -3,12 +3,8 @@ Welcome to the jupyanno wiki!
 ## Creating a new task
 ```
 annotation_task = {
-    'auth': {'dbuser': 'web_demo', 
-             'dbpassword': 'webdemo1', 
-             'full_mongo_uri': 'mongodb://{dbuser}:{dbpassword}@ds161411.mlab.com:61411/jupyanno_demo',
-             'dburl': 'ds161411.mlab.com',
-             'dbport': 61411,
-             'dbname': 'jupyanno_demo'
+    'google_forms': {'form_url': 'https://docs.google.com/forms/d/e/1FAIpQLSfBmvqCVeDA7IZP2_mw_HZ0OTgDk2a0JN4VlY5KScECWC-_yw/viewform', 
+    'sheet_url': ''
             },
     'dataset': {
         'image_path': 'Image Index', # column name
@@ -33,6 +29,10 @@ The simpliest backend is Google Forms which is what we will use as our append-on
 
 Then go to share/send and get the link which should look something like this
 - https://docs.google.com/forms/d/e/1FAIpQLSfBmvqCVeDA7IZP2_mw_HZ0OTgDk2a0JN4VlY5KScECWC-_yw/viewform
+
+This is the URL to insert in the task.json under the `form_url` field
+
+You can then create a google sheet for the output which is publically visible (anyone with a link can view)
 
 
 ## PyMongo Setup
