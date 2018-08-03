@@ -22,6 +22,19 @@ with open('task.json', 'w') as f:
     json.dump(annotation_task, f)
 ```
 
+## Google Forms Backend
+The simpliest backend is Google Forms which is what we will use as our append-only setup. First create a public google form with the following short-response fields
+- annotator
+- task
+- item_id
+- label
+- session
+- time
+
+Then go to share/send and get the link which should look something like this
+- https://docs.google.com/forms/d/e/1FAIpQLSfBmvqCVeDA7IZP2_mw_HZ0OTgDk2a0JN4VlY5KScECWC-_yw/viewform
+
+
 ## PyMongo Setup
 
 ```
